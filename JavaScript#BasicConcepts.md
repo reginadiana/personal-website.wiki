@@ -32,4 +32,10 @@ For add values in an array, do:
 lista.push(something);
 ```
 
+For add some object:
+
+```
+lista.unshift(someObject);
+```
+
 
