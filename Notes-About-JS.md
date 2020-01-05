@@ -6,11 +6,11 @@ We can **to read** this elements using loop for, but, only this.
 
 Example:
 ```
-var nodes = document.getElementsByTagName('p'); <br>
+var nodes = document.getElementsByTagName('p'); 
 
-for (var i = 0; i < nodes.length; ++i) {<br>
-    console.log(nodes[i]);<br>
-}<br>
+for (var i = 0; i < nodes.length; ++i) {
+    console.log(nodes[i]);
+}
 ```
 
 For to do same **modification**, I find this solution:
@@ -18,14 +18,14 @@ For to do same **modification**, I find this solution:
 ```
 var inputs = document.querySelectorAll("div#main div"); //Request all divs inside div#main <br>
 
-inputs.forEach(function(input) { <br>
-  input.addEventListener('mouseover', function hover() { <br>
-    input.style.background = '#D46855'; <br>
+inputs.forEach(function(input) { 
+  input.addEventListener('mouseover', function hover() { 
+    input.style.background = '#D46855'; 
   }); <br>
 
-  input.addEventListener('mouseleave', function leave() { <br>
-    input.style.background = '#81D455'; <br>
+  input.addEventListener('mouseleave', function leave() { 
+    input.style.background = '#81D455'; 
 
-  }); <br>
-}); <br>
+  }); 
+}); 
 ```
