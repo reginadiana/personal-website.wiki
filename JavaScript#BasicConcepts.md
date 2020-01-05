@@ -1,3 +1,5 @@
+# Converting Bases 
+
 Converting string to number: 
 
 ```
@@ -9,6 +11,25 @@ Converting number to string:
 ```
 var number = 3;
 texto = number.pasetInt(); 
+```
+
+# Arrays
+
+For create an array in JS, just declare a variable:
+
+```
+var lista;
+
+// Or
+
+var lista = ["Diana", "Camila", "Emma"];
+
+```
+
+For add values in an array, do: 
+
+```
+lista.push(something);
 ```
 
 
