@@ -18,7 +18,7 @@ texto = number.pasetInt();
 For create an array in JS, just declare a variable:
 
 ```
-var lista;
+var lista = [];
 
 // Or
 
