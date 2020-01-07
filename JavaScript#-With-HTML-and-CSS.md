@@ -26,7 +26,7 @@ allDivs.forEach(function(input) {
   });
 ```
 
-# Get the value inserted by user in tag input 
+## Get the value inserted by user in tag input 
 
 In HTML file: 
 ```
