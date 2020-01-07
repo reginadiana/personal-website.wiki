@@ -1,4 +1,4 @@
-For create a div element and associate a id for him:
+For **create a div** element and **associate a id** for him:
 
 In HTML file: 
 ```
@@ -12,4 +12,15 @@ In JavaScript file:
 ```
 var newSquare = document.createElement("div");
 $(newSquare).attr('id', 'divNumer'+i.toString());
+```
+For capture the id of div again, do:
+
+```
+var allDivs = document.querySelectorAll("div#main div"); //Request all divs inside div#main 
+
+allDivs.forEach(function(input) {
+  input.addEventListener('mouseover', function hover() {
+    input.style.boxShadow = "0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19)"; //The shadow will be put for him
+    alert(this.id);
+  });
 ```
