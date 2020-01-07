@@ -13,7 +13,7 @@ In JavaScript file:
 var newSquare = document.createElement("div");
 $(newSquare).attr('id', 'divNumer'+i.toString());
 ```
-For capture the id of div again, do:
+For **capture the id** of div again, do:
 
 ```
 var allDivs = document.querySelectorAll("div#main div"); //Request all divs inside div#main 
