@@ -38,7 +38,7 @@ For add some object:
 lista.unshift(someObject);
 ```
 
-How to put the first letter of some string in uppercase: 
+How to put the **first letter** of some string in **uppercase**: 
 
 ```
 caseSun[s][0].toUpperCase()+caseSun[s].slice(1);
