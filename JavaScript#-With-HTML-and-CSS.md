@@ -51,3 +51,15 @@ function sendDadas() {
     alert(input);
 }
 ```
+
+## Checking a email
+
+```
+//Validate user email
+    function validateEmail(email) {
+	  var re = /^(([^<>()[\]\\.,;:\s@\"]+(\.[^<>()[\]\\.,;:\s@\"]+)*)|(\".+\"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/;
+	  return re.test(email); //This command will check is there are some element of variable "re" in "email"
+
+    }
+	alert(validateEmail(emailUser)); //Can be true or false
+```
