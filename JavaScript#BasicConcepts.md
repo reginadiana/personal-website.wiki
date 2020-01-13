@@ -13,7 +13,16 @@ var number = 3;
 texto = number.pasetInt(); 
 ```
 
+Converting string to float: 
+
+```
+var texto= 3;
+number= texto.pasetFloat(); 
+```
+
 # Arrays
+
+Important: Objects don't have a .length property. So, we using **Do While** for go through the array
 
 For create an array in JS, just declare a variable:
 
