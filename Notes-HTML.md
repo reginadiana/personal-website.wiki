@@ -17,6 +17,7 @@ Not ordened list:
 ```
 <ul type="square, circle, disc"></ul>
 ```
+## Tables 
 Create **tables**: 
 ```
 <table border="5" width="20%">
@@ -51,5 +52,41 @@ Create **tables**:
 		<td colspan="2">Preenchendo 2 linhas </td>
 	</tr>
 </table>
+```
+## Form
+```
+<form>
+
+	<!--The value tag will armazened the information inputed in url after the user click in button submit-->
+
+	<h2>Sing In</h2>
+		<h3>Name</h3>
+			<input type="text" name="name"></input> 
+		<h3>Password</h3>	
+			<input type="password" name="pass">
+		<input type="submit" name="but" value="Login">
+
+	<h2>New Count</h2>
+
+		<h3>H or M</h3> <!--The user have one single option-->
+			<input type="radio" name="sex" value="M"> Masc.
+			<input type="radio" name="sex" value="F"> Fem.
+
+		<h3>Choice some:</h3> <!--The user have any options-->
+			<input type="checkbox" name="fut" value="fut"> Basketbool
+			<input type="checkbox" name="make" value="make"> Makes
+
+		<h3>Where do you live?</h3>
+			<select name="state"> <!--The user have one single option-->
+				<option value="sp">SP</option>
+				<option value="mg">MG</option>
+			</select>
+
+		<h3>Do you have some subject? Tell us:</h2>
+		<textarea value="text"></textarea>
+		<br>
+		<input type="submit" name="sub" value="Create a new count">
+
+</form>
 ```
 **WebSite Lorem Ipsum**: Generate aleatory texts automatic in any languages.
