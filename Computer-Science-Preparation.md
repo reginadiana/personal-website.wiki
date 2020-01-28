@@ -56,7 +56,7 @@ Look for atomic micro-projects to build. For example, navbar, different navbars,
 
 Don't thing. Start coding. Look up tutorials on how to build a specific thing and start cooding. Knowing without talking action is not knowing. 
 
-###Repeat
+### Repeat
 
 Building something where is not enough. You need repetition. A lot of it. Building multiple navbars, footers, hero, hambuger, contact, etc
 
@@ -70,7 +70,7 @@ Building something where is not enough. You need repetition. A lot of it. Buildi
 * If you go fast, you'll crash 
 * **If you know CSS very well, you go to learn bootstrop in one day** 
 
-##When to move on
+## When to move on
 
 * You have built over at least a dozen micro-components without Javacript 
 * You have build at least 5-10 single and muilt-page websites
@@ -78,9 +78,9 @@ Building something where is not enough. You need repetition. A lot of it. Buildi
 * If I told you to make a simples navbar that collapses responsively in mobile and table. It should take you no more than 15 minutes. 
 *Spend about 100hrs learning and building thing with pure html/css. 49% learning, 51% building 
 
-#Git. Github. Command Line.
+# Git. Github. Command Line.
 
-##How?
+## How?
 
 *Git Documentation
 *For cli, youtub or documentation
@@ -101,6 +101,22 @@ MDS documentation
 Youtube (free course) Again, be careful no to waste your time on crap tutorials. Traversy media. Wes boks. Level up tutorials. Whatsdev. Touch and leave. 
 
 *Spend more time on in-depth blog tutorials for projects. They'll be well written and more updated.*
+
+*Nothing alse is better then learn with a book* 
+
+## Two Things
+
+1. *Solve Algorithmic Challenges*
+Most people avoid this. Don't. It's going to be tough in the beginning. the only way is through. This will help tremendously and will teach you how to think like a programmer. 
+
+2. *Build Projects*
+If you're not doing algorithmic challenges, you're building projects. Algorithmic challenges will help you with the logic when it comes to building projects.  
+
+## Dont' quit
+
+You need to sit with the problem longer. Fall in love with the pain. 
+
+When you're doing research on a project, don't quit when you can't find the solution to your problem within the first few pages. Go to through dozens of resources until you find themm It's not a question of whether the solution is there. It's if you are going to find the solution. 
  
 
 
